@@ -10,3 +10,56 @@
 .md-header__button.md-logo img {
     height: 4.2rem;
 }
+
+/* ---- Users page: community cards ---- */
+.user-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.25rem 1.5rem;
+  margin: 1rem 0 1.5rem 0;
+  border-radius: 12px;
+  border: 1px solid var(--md-default-fg-color--lightest, #e0e0e0);
+  background-color: var(--md-default-bg-color, #ffffff);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.user-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  border-color: var(--md-accent-fg-color, #2196f3);
+}
+
+.user-card .user-logo {
+  flex: 0 0 auto;
+  width: 440px;
+  max-width: 80%;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.user-card .user-body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.user-card .user-body p {
+  margin-bottom: 0.4rem;
+}
+
+.user-card .user-body p:last-child {
+  margin-bottom: 0;
+}
+
+/* Stack vertically on narrow screens */
+@media (max-width: 720px) {
+  .user-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  .user-card .user-logo {
+    width: 180px;
+    max-width: 70%;
+  }
+}
